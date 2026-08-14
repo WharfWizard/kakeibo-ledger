@@ -7,6 +7,7 @@ import SetupView from "./SetupView";
 import LedgerView from "./LedgerView";
 import SummaryView from "./SummaryView";
 import ReflectView from "./ReflectView";
+import HistoryView from "./HistoryView";
 import { loadState, saveState } from "@/lib/storage";
 import { exportCSV, exportJSON } from "@/lib/export";
 import { blankMonth, CategoryKey, LedgerState, MonthState, ViewKey } from "@/lib/types";
@@ -106,9 +107,10 @@ export default function KakeiboApp() {
                 prev ? { ...prev, reflection: { ...prev.reflection, ...patch } } : prev
               )
             }
-            onArchive={archiveMonth}
+         onArchive={archiveMonth}
           />
         )}
+        {view === "history" && <HistoryView history={state.history} />}
 
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-4.5 text-[12.5px] text-ink-soft">
           <span className="flex flex-wrap items-center gap-x-1.5 gap-y-1">

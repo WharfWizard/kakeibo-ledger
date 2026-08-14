@@ -7,6 +7,7 @@ const TABS: { key: ViewKey; label: string }[] = [
   { key: "ledger", label: "Ledger" },
   { key: "summary", label: "Summary" },
   { key: "reflect", label: "Reflect" },
+  { key: "history", label: "History" },
 ];
 
 export default function Spine({

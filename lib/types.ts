@@ -34,7 +34,7 @@ export interface LedgerState extends MonthState {
   history: MonthState[];
 }
 
-export type ViewKey = "setup" | "ledger" | "summary" | "reflect";
+export type ViewKey = "setup" | "ledger" | "summary" | "reflect" | "history";
 
 export function blankMonth(): MonthState {
   return {
