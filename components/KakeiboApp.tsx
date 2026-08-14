@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import Spine from "./Spine";
 import SetupView from "./SetupView";
 import LedgerView from "./LedgerView";
@@ -110,9 +111,12 @@ export default function KakeiboApp() {
         )}
 
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-4.5 text-[12.5px] text-ink-soft">
-          <span className="flex items-center gap-1.5">
+          <span className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
             🔒 Stored only in this browser — nothing is sent anywhere or requires an
-            account.
+            account.{" "}
+            <Link href="/why" className="font-semibold text-accent underline underline-offset-2">
+              Why no log-in?
+            </Link>
           </span>
           <span className="flex gap-2.5">
             <button
